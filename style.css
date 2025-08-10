@@ -1,0 +1,95 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #fceabb, #f8b500);
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #ff6f61;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: yellow;
+}
+
+/* Container */
+.container {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Profile Section */
+.profile-section {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.profile-section img {
+    border-radius: 95px;
+    margin-right: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+/* Headings */
+h1, h2 {
+    color: #ff6f61;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 5px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+th {
+    background-color: #ff6f61;
+    color: white;
+}
+
+/* Links */
+.link-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #ff6f61;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.link-btn:hover {
+    background-color: #ff8f81;
+}
